@@ -1,0 +1,177 @@
+/* EduLink GH — optional balanced dark theme */
+
+.root,
+.app-frame {
+    -fx-background-color: #121A24;
+    -fx-accent: #57B883;
+}
+
+.label {
+    -fx-text-fill: #EDF3F8;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #53687A;
+}
+
+.text-field,
+.password-field,
+.combo-box,
+.date-picker {
+    -fx-background-color: #1A2633;
+    -fx-border-color: #344657;
+    -fx-text-fill: #EDF3F8;
+    -fx-prompt-text-fill: #8FA0B0;
+}
+
+.text-field:hover,
+.password-field:hover,
+.combo-box:hover,
+.date-picker:hover {
+    -fx-border-color: #52697B;
+}
+
+.text-field:focused,
+.password-field:focused,
+.combo-box:focused,
+.date-picker:focused {
+    -fx-border-color: #57B883;
+    -fx-effect: dropshadow(gaussian, rgba(87,184,131,0.18), 10, 0, 0, 2);
+}
+
+.combo-box .list-cell,
+.combo-box-popup .list-view,
+.combo-box-popup .list-cell {
+    -fx-background-color: #1A2633;
+    -fx-text-fill: #EDF3F8;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #263746;
+}
+
+.table-view,
+.list-view {
+    -fx-background-color: #1A2633;
+    -fx-border-color: #344657;
+}
+
+.table-row-cell,
+.list-cell {
+    -fx-background-color: #1A2633;
+    -fx-text-fill: #EDF3F8;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #1F2D3A;
+}
+
+.table-row-cell:selected,
+.list-cell:selected {
+    -fx-background-color: #1B4A36;
+}
+
+.separator .line {
+    -fx-border-color: #344657;
+}
+
+.context-menu,
+.theme-selector-menu {
+    -fx-background-color: #1A2633;
+    -fx-border-color: #344657;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+}
+
+.menu-item .label,
+.theme-selector-menu .menu-item .label {
+    -fx-text-fill: #EDF3F8;
+}
+
+.menu-item:focused,
+.theme-selector-menu .menu-item:focused {
+    -fx-background-color: #263746;
+}
+
+.tooltip {
+    -fx-background-color: #263746;
+    -fx-text-fill: #EDF3F8;
+}
+
+
+/* Dynamically inserted page content */
+.scroll-pane,
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.dialog-pane,
+.dialog-pane .header-panel {
+    -fx-background-color: #1A2633;
+}
+
+.dialog-pane .content,
+.dialog-pane .label {
+    -fx-text-fill: #EDF3F8;
+}
+
+.check-box {
+    -fx-text-fill: #EDF3F8;
+}
+
+.check-box .box {
+    -fx-background-color: #22303D;
+    -fx-border-color: #52697B;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #EDF3F8;
+}
+
+.button-bar .button {
+    -fx-border-color: #52697B;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #1A2633;
+}
+
+
+.appearance-toolbar {
+    -fx-background-color: #101820;
+    -fx-border-color: #314354;
+    -fx-border-width: 0 0 1 0;
+}
+
+
+/* Session description field */
+.session-description-field {
+    -fx-control-inner-background: #1A2633;
+    -fx-background-color: #1A2633;
+    -fx-text-fill: #EDF3F8;
+    -fx-prompt-text-fill: #8FA0B0;
+    -fx-border-color: #344657;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+    -fx-border-width: 1.5;
+    -fx-font-size: 14px;
+    -fx-padding: 2;
+}
+
+.session-description-field .content {
+    -fx-background-color: #1A2633;
+    -fx-background-radius: 12;
+    -fx-padding: 10 12;
+}
+
+.session-description-field .text {
+    -fx-fill: #EDF3F8;
+}
+
+.session-description-field:focused {
+    -fx-border-color: #57B883;
+    -fx-effect: dropshadow(gaussian, rgba(87,184,131,0.18), 10, 0, 0, 2);
+}

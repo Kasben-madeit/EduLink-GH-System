@@ -1,0 +1,20 @@
+EduLink GH GitHub Cleanup Notes
+
+This package was prepared for GitHub upload.
+
+Removed/excluded:
+- build outputs such as target/, .class, .jar, .war
+- logs, runtime files, uploads, temporary folders and local data
+- .env files and local/private properties files
+- database dumps and local database files
+- certificate/key files
+- archived ZIP/RAR/7Z packages
+
+Sanitized:
+- public server IP changed to YOUR_SERVER_IP
+- default demo passwords changed to placeholders
+- JWT demo secret changed to a placeholder
+- application.properties kept environment-variable based
+
+Use the v1.0.7 full source as the main project.
+The older v1.0.6 client ZIP was not included because v1.0.7 is the latest code uploaded.

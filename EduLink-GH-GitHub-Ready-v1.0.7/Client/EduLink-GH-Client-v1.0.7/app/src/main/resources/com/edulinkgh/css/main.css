@@ -1,0 +1,191 @@
+/* EduLink GH — cohesive light theme */
+
+.root {
+    -fx-font-family: "Segoe UI Variable", "Segoe UI", "Inter", Arial, sans-serif;
+    -fx-font-smoothing-type: lcd;
+    -fx-background-color: #F7F9FC;
+    -fx-accent: #146C43;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.label {
+    -fx-text-fill: #102A43;
+}
+
+.scroll-pane,
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical {
+    -fx-pref-width: 7px;
+}
+
+.scroll-bar:horizontal {
+    -fx-pref-height: 7px;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #C8D3DE;
+    -fx-background-radius: 10;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+.text-field,
+.password-field,
+.combo-box,
+.date-picker {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #DCE5EE;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-border-width: 1.4;
+    -fx-padding: 11 13 11 13;
+    -fx-font-size: 14px;
+    -fx-text-fill: #102A43;
+    -fx-prompt-text-fill: #9AA8B6;
+}
+
+.text-field:hover,
+.password-field:hover,
+.combo-box:hover,
+.date-picker:hover {
+    -fx-border-color: #B8C7D5;
+}
+
+.text-field:focused,
+.password-field:focused,
+.combo-box:focused,
+.date-picker:focused {
+    -fx-border-color: #146C43;
+    -fx-effect: dropshadow(gaussian, rgba(20,108,67,0.12), 10, 0, 0, 2);
+}
+
+.button {
+    -fx-cursor: hand;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.button:hover {
+    -fx-opacity: 0.94;
+}
+
+.button:pressed {
+    -fx-opacity: 0.82;
+    -fx-translate-y: 1;
+}
+
+.button:disabled {
+    -fx-opacity: 0.58;
+}
+
+.toggle-button {
+    -fx-cursor: hand;
+}
+
+.tooltip {
+    -fx-background-color: #102A43;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 8 10;
+    -fx-font-size: 12px;
+}
+
+.table-view,
+.list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E2E9F0;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+}
+
+.separator .line {
+    -fx-border-color: #E6ECF2;
+}
+
+.context-menu {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(16,42,67,0.18), 18, 0, 0, 5);
+}
+
+/* Global application frame and one-click appearance switch */
+.app-frame {
+    -fx-background-color: #F7F9FC;
+}
+
+.theme-selector-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+.theme-selector-button:hover {
+    -fx-opacity: 0.96;
+}
+
+.theme-selector-button:pressed {
+    -fx-opacity: 0.86;
+    -fx-translate-y: 0;
+}
+
+
+.appearance-toolbar {
+    -fx-background-color: #F7F9FC;
+    -fx-border-color: #E5ECF2;
+    -fx-border-width: 0 0 1 0;
+}
+
+
+/* Session description field */
+.session-description-field {
+    -fx-control-inner-background: #FFFFFF;
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #102A43;
+    -fx-prompt-text-fill: #8A98A6;
+    -fx-border-color: #DCE5EE;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+    -fx-border-width: 1.5;
+    -fx-font-size: 14px;
+    -fx-padding: 2;
+}
+
+.session-description-field .content {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-padding: 10 12;
+}
+
+.session-description-field .text {
+    -fx-fill: #102A43;
+}
+
+.session-description-field:focused {
+    -fx-border-color: #146C43;
+    -fx-effect: dropshadow(gaussian, rgba(20,108,67,0.12), 10, 0, 0, 2);
+}

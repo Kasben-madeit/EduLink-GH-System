@@ -1,0 +1,27 @@
+# Maven build output
+**/target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Local secrets and environment files
+.env
+*.local.properties
+
+# Runtime uploads and logs
+uploads/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+.tools/
+logs/
+edulinkgh-backend/data/
+edulinkgh-backend/uploads/

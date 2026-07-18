@@ -1,0 +1,63 @@
+# Build outputs
+target/
+build/
+out/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE/editor files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.old
+
+# Runtime/local data
+runtime/
+logs/
+uploads/
+data/
+tmp/
+temp/
+backups/
+
+# Secrets and private configs
+.env
+.env.*
+server-secrets.ps1
+application-local.properties
+application-secret.properties
+application-prod.properties
+
+# Database/backups
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+
+# Certificates/keys
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.crt
+
+# Packaged archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
